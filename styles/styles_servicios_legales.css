@@ -1,0 +1,292 @@
+/* Tipografías generales */
+body {
+    font-family: 'Public Sans', sans-serif;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Lora', serif;
+}
+
+/* Imagen del hero */
+.hero-img {
+    background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCtpXXB1fpcrvaRMmLulJ010z8jIB1q3qL_tihN486_PzQMWxbF0zV48qIIEZ2xjqj0yCb1uD3HsetdcJTaueXfcZJvQdwWRLELlEjNWVHv4Yt1lHPhdL3KUDGA-x9Ea5xrlteT1qx-r8YPZ9znOvULdLBpWXIXxj8icAa6r21bEBw5MnEcLXKojEQyV35S6ahzeI7jqWrFxnQ3x4yDN8p6Qh3HT_GM1NZn1YRYQxdZTw82EAsF1cu8LuqmleR9ubivl2U2XtA7nA");
+    background-size: cover;
+    background-position: center;
+    height: 280px;
+}
+
+/* Tarjetas de estadísticas */
+.stat-card h2 {
+    font-family: 'Lora', serif;
+}
+
+/* Tarjetas de valores */
+.value-card {
+    transition: box-shadow .3s;
+}
+.value-card:hover {
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+.footer-link {
+    color: #555;
+    text-decoration: none;
+}
+.footer-link:hover {
+    color: #0A2342;
+}
+
+/* =========================================================
+   VARIABLES DE COLOR Y TIPOGRAFÍA
+   ========================================================= */
+:root {
+    --primary: #0A2B4C;
+    --secondary: #F0F2F5;
+    --accent: #C5B358;
+    --text-light: #212529;
+    --text-dark: #F0F2F5;
+}
+
+/* Tipografía global */
+body {
+    font-family: 'Public Sans', sans-serif;
+    color: var(--text-light);
+}
+
+/* =========================================================
+   NAVBAR
+   ========================================================= */
+.custom-navbar {
+    backdrop-filter: blur(8px);
+}
+
+/* Links de navbar */
+.nav-link {
+    font-weight: 500;
+    transition: 0.2s;
+}
+.nav-link:hover {
+    color: var(--primary);
+}
+
+/* =========================================================
+   HERO SECTION
+   ========================================================= */
+.hero-section {
+    min-height: 90vh;
+    padding: 80px 20px;
+    background: 
+        linear-gradient(rgba(10, 43, 76, 0.7), rgba(10, 43, 76, 0.9)),
+        url("https://lh3.googleusercontent.com/aida-public/AB6AXuDtAT9lzfbAJ1E1-Pb3biTvCWbHVgY0oaQyPkZlTe_hpEpjwC9cOY7P3d2lrWefjLxcsJcNqCx5hiYS30N-OSG4yO9mvmtzhTa75rcWpmOT39E8_zzO0Tp3aCCo6i55wfoiSeRE-x9qzDI0a3y_bS5mtO3_oCZ1uTLmGUmIY_9PF6WCtxzEzzrHOVcmDtVcISLiU9oAXfzboa51kvwxyf2u18hroi9agVOuOAImrg1WtvxYWS-VPcmW96ZsqasId9mtHXEHZnBtMg")
+        center/cover no-repeat;
+    color: white;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+/* =========================================================
+   TARJETAS DE ÁREAS DE PRÁCTICA
+   ========================================================= */
+.practice-card {
+    padding: 30px 20px;
+    border: 1px solid var(--secondary);
+    background: white;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+.practice-card:hover {
+    box-shadow: 0 6px 25px rgba(0,0,0,0.1);
+    transform: translateY(-5px);
+}
+
+/* Icono redondo */
+.practice-icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: rgba(10,43,76,0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+/* =========================================================
+   EQUIPO / FOTOS
+   ========================================================= */
+.team-photo {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    transition: 0.3s ease-in-out;
+}
+.grayscale {
+    filter: grayscale(100%);
+}
+.grayscale:hover {
+    filter: grayscale(0);
+}
+
+/* =========================================================
+   TESTIMONIOS
+   ========================================================= */
+.testimonial-box {
+    max-width: 600px;
+    padding: 30px;
+}
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+footer {
+    background-color: var(--primary);
+}
+
+.footer-link {
+    text-decoration: none;
+    color: #d7d7d7;
+    transition: 0.2s;
+}
+.footer-link:hover {
+    color: white;
+}
+
+.footer-social-link {
+    color: #d7d7d7;
+    transition: 0.3s;
+}
+.footer-social-link:hover {
+    color: white;
+    transform: scale(1.1);
+}
+
+/* Espaciado en móviles */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 120px 20px;
+    }
+}
+
+/* ================================
+   Fuente y ajustes globales
+   ================================ */
+body {
+    font-family: 'Public Sans', sans-serif;
+    background-color: #F8F9FA;
+    color: #343A40;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Public Sans', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+/* ================================
+   Colores corporativos
+   ================================ */
+.text-primary {
+    color: #0A2342 !important;
+}
+
+.btn-primary {
+    background-color: #0A2342;
+    border-color: #0A2342;
+}
+
+.btn-primary:hover {
+    background-color: #071A31;
+    border-color: #071A31;
+}
+
+.btn-accent {
+    background-color: #C4B57D;
+    border-color: #C4B57D;
+}
+
+.btn-accent:hover {
+    opacity: 0.9;
+}
+
+/* ================================
+   Tarjetas de servicio
+   ================================ */
+.service-card {
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 0.75rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+}
+
+.service-icon {
+    font-size: 3rem;
+    color: #0A2342;
+    margin-bottom: 1rem;
+    transition: color 0.3s ease;
+}
+
+.service-card:hover .service-icon {
+    color: #C4B57D;
+}
+
+.service-link {
+    margin-top: auto;
+    font-weight: 700;
+    color: #0A2342;
+}
+
+.service-link:hover {
+    text-decoration: underline;
+    color: #C4B57D;
+}
+
+/* ================================
+   Botón CTA
+   ================================ */
+.btn-accent {
+    font-weight: 700;
+}
+
+.btn-accent:hover {
+    opacity: 0.9;
+}
+
+/* ================================
+   Footer
+   ================================ */
+.footer-custom {
+    background-color: #0A2342;
+}
+
+.footer-custom a.footer-social-link {
+    color: #E9ECEF;
+    transition: color 0.3s ease;
+}
+
+.footer-custom a.footer-social-link:hover {
+    color: #C4B57D;
+}
+
+/* ================================
+   Material Icons
+   ================================ */
+.material-symbols-outlined {
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24;
+}
